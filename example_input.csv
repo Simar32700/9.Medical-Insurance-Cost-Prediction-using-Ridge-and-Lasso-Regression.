@@ -1,0 +1,3 @@
+age,sex,bmi,children,smoker,region
+35,female,26.5,1,no,northeast
+50,male,31.2,2,yes,southeast

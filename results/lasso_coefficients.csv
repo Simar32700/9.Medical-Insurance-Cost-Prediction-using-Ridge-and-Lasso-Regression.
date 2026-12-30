@@ -1,0 +1,9 @@
+feature,coefficient
+numeric__age,3439.678900020854
+numeric__bmi,1825.6615672661765
+numeric__children,598.5430560686945
+categorical__sex_male,-0.0
+categorical__smoker_yes,22762.369185869917
+categorical__region_northwest,-0.0
+categorical__region_southeast,-187.27950773659825
+categorical__region_southwest,-59.29291078228556
